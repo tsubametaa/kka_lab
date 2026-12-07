@@ -36,9 +36,10 @@ docs/
 *.docx
 *.pdf
 
-# Dataset generation scripts
+# Dataset generation & analysis scripts
 scripts/build_lora_dataset.py
 scripts/dataset_builder/
+scripts/analysis/
 
 eksperimen_v3.log
 
